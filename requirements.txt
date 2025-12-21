@@ -1,0 +1,13 @@
+# Data processing
+pyspark==3.4.0
+pandas==2.0.3
+
+# Database connectors
+cassandra-driver==3.28.0
+mysql-connector-python==8.2.0
+
+# Time utilities
+time-uuid==0.2.0
+
+# Utilities
+python-dotenv==1.0.0

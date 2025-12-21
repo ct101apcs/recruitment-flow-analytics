@@ -1,0 +1,16 @@
+Column,Datatype,Status
+id,int,Auto Generate
+job_id,int,Cassandra
+dates,text,Cassandra
+hours,int,Cassandra
+disqualified_application,int,Cassandra
+qualified_application,int,Cassandra
+conversion,int,Cassandra
+company_id,int,Data Warehouse
+group_id,int,Cassandra
+campaign_id,int,Cassandra
+publisher_id,int,Cassandra
+bid_set,double,Cassandra
+clicks,int,Cassandra
+spend_hour,double,Cassandra
+sources,text,Cassandra
